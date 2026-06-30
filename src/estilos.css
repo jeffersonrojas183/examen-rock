@@ -1,0 +1,41 @@
+body {
+    font-family: 'Arimo', sans-serif;
+}
+
+.hero {
+    height: 41rem;
+    background-image: url(./assets/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.guitarra {
+    height: 20rem;
+    width: 20rem;
+    background-image: url(./assets/01.jpg); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.guitarra2 {
+    height: 20rem;
+    width: 20rem;
+    background-image: url(./assets/02.jpg); 
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-position: center;
+    
+}
+.guitarra3 {
+    height: 20rem;
+    width: 20rem;
+    background-image: url(./assets/03.jpg); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.navegador{
+    background-color: rgb(53, 190, 53);
+}
